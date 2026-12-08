@@ -28,7 +28,7 @@ When I'm not writing governance guides, I build games and tabletop tools with Co
 | <img src="images/conference-trail.png" alt="Pixel-art covered wagon full of laptops and lanyards heading to a convention center" width="120"> | **Conference Trail** <!-- open-prs:beardofedu/conference-trail --><!-- /open-prs --> | An Oregon Trail-style satirical journey from GitHub Universe to AWS re:Invent. | [Play](https://beardofedu.github.io/conference-trail/) · [Code](https://github.com/beardofedu/conference-trail) |
 | <img src="images/awesome-dnd-copilot.png" alt="Pixel-art dragon dungeon master with a d20 and a wizard robot sidekick" width="120"> | **Awesome D&D Copilot** <!-- open-prs:beardofedu/awesome-dnd-copilot --><!-- /open-prs --> | Copilot instruction files and custom agents for Dungeons & Dragons: build worlds, keep campaign lore consistent, and run sessions. | [Play](https://beardofedu.github.io/awesome-dnd-copilot/) · [Code](https://github.com/beardofedu/awesome-dnd-copilot) |
 
-🗺️ **Want the full map?** [Browse my project catalog](https://github.com/beardofedu/project-catalog) for more tools, trainings, and experiments.
+🗺️ **Want the full map?** [Browse my project catalog](https://beardofedu.github.io/project-catalog/) for more tools, trainings, and experiments.
 
 ---
 
