@@ -1,4 +1,4 @@
-name: Update open PR indicators
+name: Update project indicators
 
 on:
   schedule:
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check projects for open pull requests
+      - name: Check projects for open PRs and GitHub Pages sites
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_open_prs.py
@@ -35,5 +35,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update open PR indicators"
+          git commit -am "Update project indicators"
           git push
